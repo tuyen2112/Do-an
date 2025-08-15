@@ -1,0 +1,255 @@
+-- =================================================================
+-- DATABASE: BOOKING MAKEUP (BACKEND-CENTRIC)
+-- =================================================================
+
+DROP DATABASE IF EXISTS Booking_Makeup;
+CREATE DATABASE Booking_Makeup;
+USE Booking_Makeup;
+
+-- 1. TÀI KHOẢN NGƯỜI DÙNG
+CREATE TABLE profiles (
+    profile_id INT PRIMARY KEY AUTO_INCREMENT,
+    username VARCHAR(50) UNIQUE NOT NULL,
+    password_hash VARCHAR(255) NOT NULL,
+    email VARCHAR(100) UNIQUE NOT NULL,
+    full_name VARCHAR(100) NOT NULL,
+    address varchar(100) not null,
+    phone VARCHAR(20) NOT NULL,
+    role ENUM('admin', 'user', 'staff') NOT NULL,
+    reset_token varchar(255),
+    reset_token_expiry TIMESTAMP,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
+
+-- 2. PHÂN LOẠI TÀI KHOẢN
+CREATE TABLE admins (
+    admin_id INT PRIMARY KEY AUTO_INCREMENT,
+    profile_id INT NOT NULL UNIQUE,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    FOREIGN KEY (profile_id) REFERENCES profiles(profile_id) ON DELETE CASCADE
+);
+
+CREATE TABLE staff (
+    staff_id INT PRIMARY KEY AUTO_INCREMENT,
+    profile_id INT NOT NULL UNIQUE,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    FOREIGN KEY (profile_id) REFERENCES profiles(profile_id) ON DELETE CASCADE
+);
+
+CREATE TABLE customer_tiers (
+    tier_id INT PRIMARY KEY AUTO_INCREMENT,
+    tier_name VARCHAR(50) NOT NULL,
+    min_points INT NOT NULL,
+    discount_percent DECIMAL(5,2) NOT NULL
+);
+
+CREATE TABLE customers (
+    customer_id INT PRIMARY KEY AUTO_INCREMENT,
+    profile_id INT NOT NULL UNIQUE,
+    tier_id INT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    FOREIGN KEY (profile_id) REFERENCES profiles(profile_id) ON DELETE CASCADE,
+    FOREIGN KEY (tier_id) REFERENCES customer_tiers(tier_id) ON DELETE SET NULL
+);
+
+-- 3. DỊCH VỤ & SẢN PHẨM
+CREATE TABLE services (
+    service_id INT PRIMARY KEY AUTO_INCREMENT,
+    service_name VARCHAR(100) NOT NULL,
+    sku varchar(50),
+    description TEXT,
+    image_url TEXT,
+    price DECIMAL(10,2) NOT NULL,
+    duration INT NOT NULL
+);
+
+
+CREATE TABLE products (
+    product_id INT PRIMARY KEY AUTO_INCREMENT,
+    product_name VARCHAR(100) NOT NULL,
+    category VARCHAR(100) NOT NULL,
+    brands VARCHAR(100) NOT NULL,
+    stock INT NOT NULL DEFAULT 1,
+    is_active BOOLEAN DEFAULT TRUE,
+    description TEXT,
+    image_url TEXT
+);
+
+
+CREATE TABLE product_variants (
+    variant_id INT PRIMARY KEY AUTO_INCREMENT,
+    product_id INT ,
+    color VARCHAR(50) NOT NULL ,
+    image_url TEXT ,
+    stock INT NOT NULL DEFAULT 0 ,
+	price DECIMAL(10,2) NOT NULL,
+    sku varchar(50),
+    expiry_date Date,
+    net_weight varchar(50),
+    FOREIGN KEY (product_id) REFERENCES products(product_id) ON DELETE CASCADE,
+    UNIQUE (product_id, color) -- Đảm bảo mỗi sản phẩm không có 2 màu trùng tên
+);
+
+CREATE TABLE combos (
+    combo_id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(100) NOT NULL,
+    description TEXT,
+    image_url TEXT,
+    price DECIMAL(10,2) NOT NULL,
+    is_active BOOLEAN DEFAULT TRUE
+);
+
+CREATE TABLE combo_items (
+    combo_item_id INT PRIMARY KEY AUTO_INCREMENT,
+    combo_id INT NOT NULL,
+    product_id INT,
+    service_id INT,
+    product_variant_id INT,
+    quantity INT NOT NULL DEFAULT 1,
+    FOREIGN KEY (combo_id) REFERENCES combos(combo_id) ON DELETE CASCADE,
+    FOREIGN KEY (product_id) REFERENCES products(product_id) ON DELETE CASCADE,
+    FOREIGN KEY (service_id) REFERENCES services(service_id) ON DELETE CASCADE,
+    FOREIGN KEY (product_variant_id) REFERENCES product_variants(variant_id) ON DELETE CASCADE
+);
+
+-- 4. ĐƠN HÀNG
+CREATE TABLE orders (
+    order_id INT PRIMARY KEY AUTO_INCREMENT,
+    customer_id INT NOT NULL,
+    subtotal_amount DECIMAL(10,2) NOT NULL,
+    total_amount DECIMAL(10,2) NOT NULL,
+    note TEXT,
+    status ENUM('pending', 'completed', 'cancelled') DEFAULT 'pending',
+    payment_status ENUM('pending', 'completed') DEFAULT 'pending',
+    order_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (customer_id) REFERENCES customers(customer_id) ON DELETE CASCADE
+);
+
+CREATE TABLE order_items (
+    order_item_id INT PRIMARY KEY AUTO_INCREMENT,
+    order_id INT NOT NULL,
+    product_id INT,
+    product_variant_id INT,
+    combo_id INT,
+    quantity INT NOT NULL,
+    unit_price DECIMAL(10,2) NOT NULL,
+    FOREIGN KEY (product_variant_id) REFERENCES product_variants(variant_id) ON DELETE SET NULL,
+    FOREIGN KEY (order_id) REFERENCES orders(order_id) ON DELETE CASCADE,
+    FOREIGN KEY (product_id) REFERENCES products(product_id) ON DELETE SET NULL,
+    FOREIGN KEY (combo_id) REFERENCES combos(combo_id) ON DELETE SET NULL
+);
+
+-- 5. LỊCH HẸN
+CREATE TABLE bookings (
+    booking_id INT PRIMARY KEY AUTO_INCREMENT,
+    customer_id INT NOT NULL,
+    service_id INT NOT NULL,
+    staff_id INT,
+    note text,
+    booking_date DATE NOT NULL,
+    start_time TIME NOT NULL,
+    end_time TIME NOT NULL,
+    created_at timestamp,  -- Thời điểm lịch hẹn được tạo
+    updated_at timestamp,  -- Thời điểm lịch hẹn được cập nhật lần cuối
+    status ENUM('pending', 'confirmed', 'cancelled','completed') DEFAULT 'pending',
+    FOREIGN KEY (customer_id) REFERENCES customers(customer_id) ON DELETE CASCADE,
+    FOREIGN KEY (service_id) REFERENCES services(service_id) ON DELETE CASCADE,
+    FOREIGN KEY (staff_id) REFERENCES staff(staff_id) ON DELETE SET NULL,
+    UNIQUE (service_id, booking_date, start_time, staff_id)  -- Đảm bảo một nhân viên không thể có 2 lịch hẹn trùng giờ.
+);
+
+-- 6. TÍCH ĐIỂM (LOYALTY)
+CREATE TABLE loyalty (
+    loyalty_id INT PRIMARY KEY AUTO_INCREMENT,
+    customer_id INT NOT NULL UNIQUE,
+    points INT NOT NULL DEFAULT 0,
+    FOREIGN KEY (customer_id) REFERENCES customers(customer_id) ON DELETE CASCADE
+);
+
+CREATE TABLE loyalty_transactions (
+    transaction_id INT PRIMARY KEY AUTO_INCREMENT,
+    loyalty_id INT NOT NULL,
+    order_id INT,
+    points_earned INT NOT NULL,
+    description VARCHAR(255),
+    transaction_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (loyalty_id) REFERENCES loyalty(loyalty_id) ON DELETE CASCADE,
+    FOREIGN KEY (order_id) REFERENCES orders(order_id) ON DELETE SET NULL
+);
+
+-- 7. MÃ GIẢM GIÁ
+CREATE TABLE discount_codes (
+    discount_code_id INT PRIMARY KEY AUTO_INCREMENT,
+    code VARCHAR(20) UNIQUE NOT NULL,
+    discount_percent DECIMAL(5,2) NOT NULL,
+    start_date DATE NOT NULL,
+    end_date DATE NOT NULL,
+    max_uses INT NOT NULL,
+    used_count INT NOT NULL DEFAULT 0,
+    min_order_amount DECIMAL(10,2)
+);
+
+CREATE TABLE order_discounts (
+    order_discount_id INT PRIMARY KEY AUTO_INCREMENT,
+    order_id INT NOT NULL UNIQUE,
+    discount_code_id INT NOT NULL,
+    discount_amount DECIMAL(10,2) NOT NULL,
+    FOREIGN KEY (order_id) REFERENCES orders(order_id) ON DELETE CASCADE,
+    FOREIGN KEY (discount_code_id) REFERENCES discount_codes(discount_code_id) ON DELETE CASCADE
+);
+
+
+-- 8. THÔNG BÁO
+CREATE TABLE notifications (
+    notification_id INT PRIMARY KEY AUTO_INCREMENT,
+    customer_id INT NOT NULL,
+    order_id INT,
+    booking_id INT,
+    message TEXT NOT NULL,
+    is_read BOOLEAN DEFAULT FALSE,
+    notification_type ENUM('order_status', 'booking_status', 'reminder', 'promotion') NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (customer_id) REFERENCES customers(customer_id) ON DELETE CASCADE,
+    FOREIGN KEY (order_id) REFERENCES orders(order_id) ON DELETE SET NULL,
+    FOREIGN KEY (booking_id) REFERENCES bookings(booking_id) ON DELETE SET NULL
+);
+
+-- 9. LOG HỆ THỐNG & EMAIL
+CREATE TABLE audit_logs (
+    log_id INT PRIMARY KEY AUTO_INCREMENT,
+    profile_id INT,
+    action VARCHAR(255),
+    table_name VARCHAR(100),
+    old_data TEXT,
+    new_data TEXT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (profile_id) REFERENCES profiles(profile_id) ON DELETE SET NULL
+);
+
+CREATE TABLE email_templates (
+    template_id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(100) NOT NULL,
+    subject VARCHAR(255),
+    body TEXT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE email_logs (
+    log_id INT PRIMARY KEY AUTO_INCREMENT,
+    recipient_email VARCHAR(100) NOT NULL,
+    subject VARCHAR(255),
+    body TEXT,
+    status ENUM('sent', 'failed') DEFAULT 'sent',
+    sent_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    customer_id INT,
+    FOREIGN KEY (customer_id) REFERENCES customers(customer_id) ON DELETE SET NULL
+);
+
+
+-- INDEXES
+CREATE INDEX idx_order_customer ON orders(customer_id);
+CREATE INDEX idx_booking_staff_date ON bookings(booking_date, staff_id);
