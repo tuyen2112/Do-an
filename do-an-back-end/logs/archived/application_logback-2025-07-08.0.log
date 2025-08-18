@@ -1,0 +1,875 @@
+2025-07-08 01:40:16.940 [http-nio-8181-exec-10] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu đăng nhập cho username: admin5
+2025-07-08 01:40:17.404 [http-nio-8181-exec-10] INFO  c.g.d.service.impl.AuthServiceImpl [] - Đăng nhập thành công cho user: admin5 (ID: 6)
+2025-07-08 02:02:32.067 [http-nio-8181-exec-7] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu đăng nhập cho username: admin5
+2025-07-08 02:02:32.336 [http-nio-8181-exec-7] INFO  c.g.d.service.impl.AuthServiceImpl [] - Đăng nhập thành công cho user: admin5 (ID: 6)
+2025-07-08 02:24:24.541 [http-nio-8181-exec-10] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu đăng nhập cho username: admin5
+2025-07-08 02:24:24.733 [http-nio-8181-exec-10] INFO  c.g.d.service.impl.AuthServiceImpl [] - Đăng nhập thành công cho user: admin5 (ID: 6)
+2025-07-08 02:41:29.074 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown [] - Commencing graceful shutdown. Waiting for active requests to complete
+2025-07-08 02:41:29.101 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown [] - Graceful shutdown complete
+2025-07-08 02:41:29.160 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-08 02:41:29.169 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource [] - HikariPool-1 - Shutdown initiated...
+2025-07-08 02:41:29.175 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource [] - HikariPool-1 - Shutdown completed.
+2025-07-08 02:41:35.449 [background-preinit] INFO  o.h.validator.internal.util.Version [] - HV000001: Hibernate Validator 8.0.2.Final
+2025-07-08 02:41:35.499 [main] INFO  c.greenacademy.doan.DoAnApplication [] - Starting DoAnApplication using Java 21.0.7 with PID 6388 (C:\Users\nguye\IdeaProjects\do-an\target\classes started by nguye in C:\Users\nguye\IdeaProjects\do-an)
+2025-07-08 02:41:35.500 [main] INFO  c.greenacademy.doan.DoAnApplication [] - No active profile set, falling back to 1 default profile: "default"
+2025-07-08 02:41:36.900 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-07-08 02:41:36.902 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-08 02:41:37.172 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Finished Spring Data repository scanning in 260 ms. Found 18 JPA repository interfaces.
+2025-07-08 02:41:37.200 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-07-08 02:41:37.201 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-07-08 02:41:37.226 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.AuditLogRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 02:41:37.226 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.BookingRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 02:41:37.227 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.ComboRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 02:41:37.227 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.CustomerRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 02:41:37.227 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.CustomerTierRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 02:41:37.227 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.DiscountCodeRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 02:41:37.227 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.EmailLogRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 02:41:37.228 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.EmailTemplateRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 02:41:37.228 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.LoyaltyRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 02:41:37.228 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.LoyaltyTransactionRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 02:41:37.228 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.NotificationRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 02:41:37.228 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.OrderComboRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 02:41:37.228 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.OrderDiscountRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 02:41:37.229 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.OrderRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 02:41:37.229 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.ProductRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 02:41:37.229 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.ProfileRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 02:41:37.230 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.ServiceRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 02:41:37.230 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.StaffRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 02:41:37.230 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Finished Spring Data repository scanning in 13 ms. Found 0 Redis repository interfaces.
+2025-07-08 02:41:38.373 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer [] - Tomcat initialized with port 8181 (http)
+2025-07-08 02:41:38.388 [main] INFO  o.a.coyote.http11.Http11NioProtocol [] - Initializing ProtocolHandler ["http-nio-8181"]
+2025-07-08 02:41:38.391 [main] INFO  o.a.catalina.core.StandardService [] - Starting service [Tomcat]
+2025-07-08 02:41:38.391 [main] INFO  o.a.catalina.core.StandardEngine [] - Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-07-08 02:41:38.458 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [] - Initializing Spring embedded WebApplicationContext
+2025-07-08 02:41:38.458 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext [] - Root WebApplicationContext: initialization completed in 2904 ms
+2025-07-08 02:41:38.686 [main] INFO  o.h.jpa.internal.util.LogHelper [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-08 02:41:38.809 [main] INFO  org.hibernate.Version [] - HHH000412: Hibernate ORM core version 6.6.15.Final
+2025-07-08 02:41:38.874 [main] INFO  o.h.c.i.RegionFactoryInitiator [] - HHH000026: Second-level cache disabled
+2025-07-08 02:41:39.307 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-07-08 02:41:39.352 [main] INFO  com.zaxxer.hikari.HikariDataSource [] - HikariPool-1 - Starting...
+2025-07-08 02:41:39.960 [main] INFO  com.zaxxer.hikari.pool.HikariPool [] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@29a50a11
+2025-07-08 02:41:39.963 [main] INFO  com.zaxxer.hikari.HikariDataSource [] - HikariPool-1 - Start completed.
+2025-07-08 02:41:40.120 [main] INFO  o.hibernate.orm.connections.pooling [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.20
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-07-08 02:41:41.979 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-07-08 02:41:42.506 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-08 02:41:43.271 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-07-08 02:41:43.952 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer [] - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsServiceImpl
+2025-07-08 02:41:48.245 [main] INFO  o.a.coyote.http11.Http11NioProtocol [] - Starting ProtocolHandler ["http-nio-8181"]
+2025-07-08 02:41:48.266 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer [] - Tomcat started on port 8181 (http) with context path '/'
+2025-07-08 02:41:48.281 [main] INFO  c.greenacademy.doan.DoAnApplication [] - Started DoAnApplication in 13.511 seconds (process running for 14.848)
+2025-07-08 02:41:58.381 [http-nio-8181-exec-4] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-07-08 02:41:58.382 [http-nio-8181-exec-4] INFO  o.s.web.servlet.DispatcherServlet [] - Initializing Servlet 'dispatcherServlet'
+2025-07-08 02:41:58.384 [http-nio-8181-exec-4] INFO  o.s.web.servlet.DispatcherServlet [] - Completed initialization in 2 ms
+2025-07-08 02:41:59.560 [http-nio-8181-exec-5] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 02:41:59.560 [http-nio-8181-exec-6] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 02:41:59.647 [http-nio-8181-exec-6] INFO  c.g.d.service.impl.AuthServiceImpl [] - Làm mới token thành công cho user: admin5
+2025-07-08 02:41:59.647 [http-nio-8181-exec-5] INFO  c.g.d.service.impl.AuthServiceImpl [] - Làm mới token thành công cho user: admin5
+2025-07-08 02:41:59.682 [http-nio-8181-exec-10] WARN  o.s.d.w.c.SpringDataJacksonConfiguration$PageModule$WarningLoggingModifier [] - Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2025-07-08 02:59:47.633 [http-nio-8181-exec-7] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 02:59:47.633 [http-nio-8181-exec-2] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 02:59:47.645 [http-nio-8181-exec-2] INFO  c.g.d.service.impl.AuthServiceImpl [] - Làm mới token thành công cho user: admin5
+2025-07-08 02:59:47.645 [http-nio-8181-exec-7] INFO  c.g.d.service.impl.AuthServiceImpl [] - Làm mới token thành công cho user: admin5
+2025-07-08 03:16:49.649 [http-nio-8181-exec-3] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 03:16:49.662 [http-nio-8181-exec-3] INFO  c.g.d.service.impl.AuthServiceImpl [] - Làm mới token thành công cho user: admin5
+2025-07-08 03:25:39.120 [http-nio-8181-exec-9] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu đăng nhập cho username: admin1
+2025-07-08 03:25:39.394 [http-nio-8181-exec-9] INFO  c.g.d.service.impl.AuthServiceImpl [] - Đăng nhập thành công cho user: admin1 (ID: 4)
+2025-07-08 03:27:36.620 [http-nio-8181-exec-1] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu đăng nhập cho username: admin1
+2025-07-08 03:27:36.753 [http-nio-8181-exec-1] INFO  c.g.d.service.impl.AuthServiceImpl [] - Đăng nhập thành công cho user: admin1 (ID: 4)
+2025-07-08 03:31:36.592 [http-nio-8181-exec-5] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu đăng nhập cho username: admin1
+2025-07-08 03:31:36.721 [http-nio-8181-exec-5] INFO  c.g.d.service.impl.AuthServiceImpl [] - Đăng nhập thành công cho user: admin1 (ID: 4)
+2025-07-08 03:33:17.421 [http-nio-8181-exec-3] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu đăng nhập cho username: admin1
+2025-07-08 03:33:17.579 [http-nio-8181-exec-3] INFO  c.g.d.service.impl.AuthServiceImpl [] - Đăng nhập thành công cho user: admin1 (ID: 4)
+2025-07-08 03:50:56.679 [http-nio-8181-exec-6] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 03:50:56.695 [http-nio-8181-exec-6] INFO  c.g.d.service.impl.AuthServiceImpl [] - Làm mới token thành công cho user: admin1
+2025-07-08 03:53:00.181 [http-nio-8181-exec-7] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu đăng nhập cho username: admin1
+2025-07-08 03:53:00.355 [http-nio-8181-exec-7] INFO  c.g.d.service.impl.AuthServiceImpl [] - Đăng nhập thành công cho user: admin1 (ID: 4)
+2025-07-08 04:10:49.669 [http-nio-8181-exec-4] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 04:10:49.683 [http-nio-8181-exec-4] INFO  c.g.d.service.impl.AuthServiceImpl [] - Làm mới token thành công cho user: admin1
+2025-07-08 04:16:07.585 [http-nio-8181-exec-9] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu đăng nhập cho username: admin5
+2025-07-08 04:16:07.816 [http-nio-8181-exec-9] INFO  c.g.d.service.impl.AuthServiceImpl [] - Đăng nhập thành công cho user: admin5 (ID: 6)
+2025-07-08 04:16:31.589 [http-nio-8181-exec-2] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu đăng nhập cho username: admin1
+2025-07-08 04:16:31.738 [http-nio-8181-exec-2] INFO  c.g.d.service.impl.AuthServiceImpl [] - Đăng nhập thành công cho user: admin1 (ID: 4)
+2025-07-08 04:18:11.334 [http-nio-8181-exec-9] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu đăng nhập cho username: admin1
+2025-07-08 04:18:11.464 [http-nio-8181-exec-9] INFO  c.g.d.service.impl.AuthServiceImpl [] - Đăng nhập thành công cho user: admin1 (ID: 4)
+2025-07-08 04:31:48.853 [http-nio-8181-exec-7] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu đăng nhập cho username: admin1
+2025-07-08 04:31:49.080 [http-nio-8181-exec-7] INFO  c.g.d.service.impl.AuthServiceImpl [] - Đăng nhập thành công cho user: admin1 (ID: 4)
+2025-07-08 04:48:51.041 [http-nio-8181-exec-3] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu đăng nhập cho username: admin1
+2025-07-08 04:48:51.179 [http-nio-8181-exec-3] INFO  c.g.d.service.impl.AuthServiceImpl [] - Đăng nhập thành công cho user: admin1 (ID: 4)
+2025-07-08 05:06:10.390 [http-nio-8181-exec-2] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 05:06:10.390 [http-nio-8181-exec-6] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 05:06:10.408 [http-nio-8181-exec-6] INFO  c.g.d.service.impl.AuthServiceImpl [] - Làm mới token thành công cho user: admin1
+2025-07-08 05:06:10.408 [http-nio-8181-exec-2] INFO  c.g.d.service.impl.AuthServiceImpl [] - Làm mới token thành công cho user: admin1
+2025-07-08 05:10:50.862 [http-nio-8181-exec-3] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu đăng nhập cho username: admin1
+2025-07-08 05:10:51.050 [http-nio-8181-exec-3] INFO  c.g.d.service.impl.AuthServiceImpl [] - Đăng nhập thành công cho user: admin1 (ID: 4)
+2025-07-08 05:28:38.600 [http-nio-8181-exec-9] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 05:28:38.609 [http-nio-8181-exec-9] INFO  c.g.d.service.impl.AuthServiceImpl [] - Làm mới token thành công cho user: admin1
+2025-07-08 05:45:49.643 [http-nio-8181-exec-10] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 05:45:49.652 [http-nio-8181-exec-10] INFO  c.g.d.service.impl.AuthServiceImpl [] - Làm mới token thành công cho user: admin1
+2025-07-08 06:03:00.662 [http-nio-8181-exec-1] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 06:03:00.670 [http-nio-8181-exec-1] INFO  c.g.d.service.impl.AuthServiceImpl [] - Làm mới token thành công cho user: admin1
+2025-07-08 06:20:11.647 [http-nio-8181-exec-8] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 06:20:11.656 [http-nio-8181-exec-8] INFO  c.g.d.service.impl.AuthServiceImpl [] - Làm mới token thành công cho user: admin1
+2025-07-08 06:37:20.635 [http-nio-8181-exec-9] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 06:37:20.645 [http-nio-8181-exec-9] INFO  c.g.d.service.impl.AuthServiceImpl [] - Làm mới token thành công cho user: admin1
+2025-07-08 06:54:40.658 [http-nio-8181-exec-4] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 06:54:40.768 [http-nio-8181-exec-4] ERROR c.g.d.service.impl.AuthServiceImpl [] - Lỗi không xác định khi làm mới token: JWT expired 230658 milliseconds ago at 2025-07-07T23:50:50.000Z. Current time: 2025-07-07T23:54:40.658Z. Allowed clock skew: 0 milliseconds.
+io.jsonwebtoken.ExpiredJwtException: JWT expired 230658 milliseconds ago at 2025-07-07T23:50:50.000Z. Current time: 2025-07-07T23:54:40.658Z. Allowed clock skew: 0 milliseconds.
+	at io.jsonwebtoken.impl.DefaultJwtParser.parse(DefaultJwtParser.java:682)
+	at io.jsonwebtoken.impl.DefaultJwtParser.parse(DefaultJwtParser.java:362)
+	at io.jsonwebtoken.impl.DefaultJwtParser.parse(DefaultJwtParser.java:94)
+	at io.jsonwebtoken.impl.io.AbstractParser.parse(AbstractParser.java:36)
+	at io.jsonwebtoken.impl.io.AbstractParser.parse(AbstractParser.java:29)
+	at io.jsonwebtoken.impl.DefaultJwtParser.parseSignedClaims(DefaultJwtParser.java:821)
+	at com.greenacademy.doan.service.impl.JwtServiceImpl.extractAllClaims(JwtServiceImpl.java:75)
+	at com.greenacademy.doan.service.impl.JwtServiceImpl.extractClaim(JwtServiceImpl.java:36)
+	at com.greenacademy.doan.service.impl.JwtServiceImpl.extractUsername(JwtServiceImpl.java:31)
+	at com.greenacademy.doan.service.impl.AuthServiceImpl.refreshToken(AuthServiceImpl.java:186)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:724)
+	at com.greenacademy.doan.service.impl.AuthServiceImpl$$SpringCGLIB$$0.refreshToken(<generated>)
+	at com.greenacademy.doan.api.AuthController.refreshToken(AuthController.java:57)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:365)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:125)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:119)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at com.greenacademy.doan.config.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:65)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:319)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:243)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:240)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:362)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:278)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1740)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2025-07-08 09:55:02.803 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [] - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h47m47s732ms81µs900ns).
+2025-07-08 10:47:17.912 [scheduling-1] INFO  c.g.d.s.i.ScheduledTaskServiceImpl [] - Starting scheduled task: Sending booking reminders...
+2025-07-08 10:47:18.352 [scheduling-1] INFO  c.g.d.s.i.ScheduledTaskServiceImpl [] - No bookings found for tomorrow that need a reminder. Task finished.
+2025-07-08 13:19:54.316 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [] - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h57m50s110ms252µs700ns).
+2025-07-08 14:00:38.874 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [] - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=40m44s557ms948µs200ns).
+2025-07-08 14:04:40.655 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [] - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m31s760ms922µs700ns).
+2025-07-08 15:06:22.705 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [] - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=23m41s401ms428µs300ns).
+2025-07-08 19:06:09.827 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [] - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2h5m45s367ms189µs200ns).
+2025-07-08 19:49:29.905 [http-nio-8181-exec-7] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu đăng nhập cho username: admin1
+2025-07-08 19:49:30.247 [http-nio-8181-exec-7] INFO  c.g.d.service.impl.AuthServiceImpl [] - Đăng nhập thành công cho user: admin1 (ID: 4)
+2025-07-08 19:50:02.996 [http-nio-8181-exec-10] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu đăng nhập cho username: admin1
+2025-07-08 19:50:03.144 [http-nio-8181-exec-10] INFO  c.g.d.service.impl.AuthServiceImpl [] - Đăng nhập thành công cho user: admin1 (ID: 4)
+2025-07-08 20:08:01.688 [http-nio-8181-exec-2] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 20:08:01.698 [http-nio-8181-exec-2] INFO  c.g.d.service.impl.AuthServiceImpl [] - Làm mới token thành công cho user: admin1
+2025-07-08 21:03:10.017 [http-nio-8181-exec-5] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 21:03:10.041 [http-nio-8181-exec-5] INFO  c.g.d.service.impl.AuthServiceImpl [] - Làm mới token thành công cho user: admin1
+2025-07-08 21:03:19.377 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [] - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=55m8s703ms190µs400ns).
+2025-07-08 21:20:20.670 [http-nio-8181-exec-9] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 21:20:20.683 [http-nio-8181-exec-9] INFO  c.g.d.service.impl.AuthServiceImpl [] - Làm mới token thành công cho user: admin1
+2025-07-08 21:37:21.664 [http-nio-8181-exec-9] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 21:37:21.680 [http-nio-8181-exec-9] ERROR c.g.d.service.impl.AuthServiceImpl [] - Lỗi không xác định khi làm mới token: JWT expired 438665 milliseconds ago at 2025-07-08T14:30:03.000Z. Current time: 2025-07-08T14:37:21.665Z. Allowed clock skew: 0 milliseconds.
+io.jsonwebtoken.ExpiredJwtException: JWT expired 438665 milliseconds ago at 2025-07-08T14:30:03.000Z. Current time: 2025-07-08T14:37:21.665Z. Allowed clock skew: 0 milliseconds.
+	at io.jsonwebtoken.impl.DefaultJwtParser.parse(DefaultJwtParser.java:682)
+	at io.jsonwebtoken.impl.DefaultJwtParser.parse(DefaultJwtParser.java:362)
+	at io.jsonwebtoken.impl.DefaultJwtParser.parse(DefaultJwtParser.java:94)
+	at io.jsonwebtoken.impl.io.AbstractParser.parse(AbstractParser.java:36)
+	at io.jsonwebtoken.impl.io.AbstractParser.parse(AbstractParser.java:29)
+	at io.jsonwebtoken.impl.DefaultJwtParser.parseSignedClaims(DefaultJwtParser.java:821)
+	at com.greenacademy.doan.service.impl.JwtServiceImpl.extractAllClaims(JwtServiceImpl.java:75)
+	at com.greenacademy.doan.service.impl.JwtServiceImpl.extractClaim(JwtServiceImpl.java:36)
+	at com.greenacademy.doan.service.impl.JwtServiceImpl.extractUsername(JwtServiceImpl.java:31)
+	at com.greenacademy.doan.service.impl.AuthServiceImpl.refreshToken(AuthServiceImpl.java:186)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:724)
+	at com.greenacademy.doan.service.impl.AuthServiceImpl$$SpringCGLIB$$0.refreshToken(<generated>)
+	at com.greenacademy.doan.api.AuthController.refreshToken(AuthController.java:57)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:365)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:125)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:119)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at com.greenacademy.doan.config.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:65)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:319)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:243)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:240)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:362)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:278)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1740)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2025-07-08 21:38:37.623 [http-nio-8181-exec-8] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu đăng nhập cho username: admin5
+2025-07-08 21:38:38.222 [http-nio-8181-exec-8] WARN  c.g.d.service.impl.AuthServiceImpl [] - Đăng nhập thất bại: Thông tin đăng nhập không chính xác cho user: admin5
+2025-07-08 21:38:45.405 [http-nio-8181-exec-6] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu đăng nhập cho username: admin5
+2025-07-08 21:38:45.606 [http-nio-8181-exec-6] INFO  c.g.d.service.impl.AuthServiceImpl [] - Đăng nhập thành công cho user: admin5 (ID: 6)
+2025-07-08 21:55:49.688 [http-nio-8181-exec-3] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 21:55:49.706 [http-nio-8181-exec-3] INFO  c.g.d.service.impl.AuthServiceImpl [] - Làm mới token thành công cho user: admin5
+2025-07-08 22:11:28.549 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown [] - Commencing graceful shutdown. Waiting for active requests to complete
+2025-07-08 22:11:28.598 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown [] - Graceful shutdown complete
+2025-07-08 22:11:28.864 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-08 22:11:28.893 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource [] - HikariPool-1 - Shutdown initiated...
+2025-07-08 22:11:28.909 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource [] - HikariPool-1 - Shutdown completed.
+2025-07-08 22:11:33.204 [background-preinit] INFO  o.h.validator.internal.util.Version [] - HV000001: Hibernate Validator 8.0.2.Final
+2025-07-08 22:11:33.254 [main] INFO  c.greenacademy.doan.DoAnApplication [] - Starting DoAnApplication using Java 21.0.7 with PID 58852 (C:\Users\nguye\IdeaProjects\do-an\target\classes started by nguye in C:\Users\nguye\IdeaProjects\do-an)
+2025-07-08 22:11:33.254 [main] INFO  c.greenacademy.doan.DoAnApplication [] - No active profile set, falling back to 1 default profile: "default"
+2025-07-08 22:11:34.608 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-07-08 22:11:34.610 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-08 22:11:34.901 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Finished Spring Data repository scanning in 278 ms. Found 18 JPA repository interfaces.
+2025-07-08 22:11:34.926 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-07-08 22:11:34.928 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-07-08 22:11:34.951 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.AuditLogRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:11:34.951 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.BookingRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:11:34.951 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.ComboRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:11:34.952 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.CustomerRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:11:34.952 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.CustomerTierRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:11:34.952 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.DiscountCodeRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:11:34.952 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.EmailLogRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:11:34.952 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.EmailTemplateRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:11:34.952 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.LoyaltyRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:11:34.953 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.LoyaltyTransactionRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:11:34.953 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.NotificationRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:11:34.953 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.OrderComboRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:11:34.953 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.OrderDiscountRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:11:34.953 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.OrderRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:11:34.954 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.ProductRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:11:34.954 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.ProfileRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:11:34.954 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.ServiceRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:11:34.954 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.StaffRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:11:34.954 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+2025-07-08 22:11:35.901 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer [] - Tomcat initialized with port 8181 (http)
+2025-07-08 22:11:35.918 [main] INFO  o.a.coyote.http11.Http11NioProtocol [] - Initializing ProtocolHandler ["http-nio-8181"]
+2025-07-08 22:11:35.920 [main] INFO  o.a.catalina.core.StandardService [] - Starting service [Tomcat]
+2025-07-08 22:11:35.921 [main] INFO  o.a.catalina.core.StandardEngine [] - Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-07-08 22:11:36.000 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [] - Initializing Spring embedded WebApplicationContext
+2025-07-08 22:11:36.001 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext [] - Root WebApplicationContext: initialization completed in 2682 ms
+2025-07-08 22:11:36.202 [main] INFO  o.h.jpa.internal.util.LogHelper [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-08 22:11:36.269 [main] INFO  org.hibernate.Version [] - HHH000412: Hibernate ORM core version 6.6.15.Final
+2025-07-08 22:11:36.306 [main] INFO  o.h.c.i.RegionFactoryInitiator [] - HHH000026: Second-level cache disabled
+2025-07-08 22:11:36.616 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-07-08 22:11:36.653 [main] INFO  com.zaxxer.hikari.HikariDataSource [] - HikariPool-1 - Starting...
+2025-07-08 22:11:37.118 [main] INFO  com.zaxxer.hikari.pool.HikariPool [] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@764a3867
+2025-07-08 22:11:37.119 [main] INFO  com.zaxxer.hikari.HikariDataSource [] - HikariPool-1 - Start completed.
+2025-07-08 22:11:37.217 [main] INFO  o.hibernate.orm.connections.pooling [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.20
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-07-08 22:11:38.971 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-07-08 22:11:39.466 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-08 22:11:40.644 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-07-08 22:11:41.425 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer [] - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsServiceImpl
+2025-07-08 22:11:45.338 [main] INFO  o.a.coyote.http11.Http11NioProtocol [] - Starting ProtocolHandler ["http-nio-8181"]
+2025-07-08 22:11:45.372 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer [] - Tomcat started on port 8181 (http) with context path '/'
+2025-07-08 22:11:45.390 [main] INFO  c.greenacademy.doan.DoAnApplication [] - Started DoAnApplication in 12.802 seconds (process running for 15.033)
+2025-07-08 22:12:54.800 [http-nio-8181-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-07-08 22:12:54.800 [http-nio-8181-exec-1] INFO  o.s.web.servlet.DispatcherServlet [] - Initializing Servlet 'dispatcherServlet'
+2025-07-08 22:12:54.802 [http-nio-8181-exec-1] INFO  o.s.web.servlet.DispatcherServlet [] - Completed initialization in 2 ms
+2025-07-08 22:12:55.600 [http-nio-8181-exec-6] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 22:12:55.666 [http-nio-8181-exec-6] INFO  c.g.d.service.impl.AuthServiceImpl [] - Làm mới token thành công cho user: admin5
+2025-07-08 22:13:34.921 [http-nio-8181-exec-5] WARN  o.s.d.w.c.SpringDataJacksonConfiguration$PageModule$WarningLoggingModifier [] - Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2025-07-08 22:30:33.699 [http-nio-8181-exec-9] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 22:30:33.715 [http-nio-8181-exec-9] INFO  c.g.d.service.impl.AuthServiceImpl [] - Làm mới token thành công cho user: admin5
+2025-07-08 22:30:50.744 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown [] - Commencing graceful shutdown. Waiting for active requests to complete
+2025-07-08 22:30:50.768 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown [] - Graceful shutdown complete
+2025-07-08 22:30:50.811 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-08 22:30:50.819 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource [] - HikariPool-1 - Shutdown initiated...
+2025-07-08 22:30:50.832 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource [] - HikariPool-1 - Shutdown completed.
+2025-07-08 22:31:01.015 [background-preinit] INFO  o.h.validator.internal.util.Version [] - HV000001: Hibernate Validator 8.0.2.Final
+2025-07-08 22:31:01.321 [main] INFO  c.greenacademy.doan.DoAnApplication [] - Starting DoAnApplication using Java 21.0.7 with PID 63724 (C:\Users\nguye\IdeaProjects\do-an\target\classes started by nguye in C:\Users\nguye\IdeaProjects\do-an)
+2025-07-08 22:31:01.324 [main] INFO  c.greenacademy.doan.DoAnApplication [] - No active profile set, falling back to 1 default profile: "default"
+2025-07-08 22:31:03.108 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-07-08 22:31:03.112 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-08 22:31:03.593 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Finished Spring Data repository scanning in 466 ms. Found 18 JPA repository interfaces.
+2025-07-08 22:31:03.644 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-07-08 22:31:03.648 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-07-08 22:31:03.694 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.AuditLogRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:31:03.695 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.BookingRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:31:03.697 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.ComboRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:31:03.702 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.CustomerRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:31:03.702 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.CustomerTierRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:31:03.703 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.DiscountCodeRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:31:03.703 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.EmailLogRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:31:03.703 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.EmailTemplateRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:31:03.704 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.LoyaltyRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:31:03.705 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.LoyaltyTransactionRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:31:03.705 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.NotificationRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:31:03.705 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.OrderComboRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:31:03.706 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.OrderDiscountRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:31:03.707 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.OrderRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:31:03.707 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.ProductRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:31:03.707 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.ProfileRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:31:03.708 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.ServiceRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:31:03.708 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.StaffRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 22:31:03.708 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Finished Spring Data repository scanning in 31 ms. Found 0 Redis repository interfaces.
+2025-07-08 22:31:05.651 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer [] - Tomcat initialized with port 8181 (http)
+2025-07-08 22:31:05.676 [main] INFO  o.a.coyote.http11.Http11NioProtocol [] - Initializing ProtocolHandler ["http-nio-8181"]
+2025-07-08 22:31:05.683 [main] INFO  o.a.catalina.core.StandardService [] - Starting service [Tomcat]
+2025-07-08 22:31:05.683 [main] INFO  o.a.catalina.core.StandardEngine [] - Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-07-08 22:31:05.804 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [] - Initializing Spring embedded WebApplicationContext
+2025-07-08 22:31:05.805 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext [] - Root WebApplicationContext: initialization completed in 4366 ms
+2025-07-08 22:31:06.538 [main] INFO  o.h.jpa.internal.util.LogHelper [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-08 22:31:06.759 [main] INFO  org.hibernate.Version [] - HHH000412: Hibernate ORM core version 6.6.15.Final
+2025-07-08 22:31:06.920 [main] INFO  o.h.c.i.RegionFactoryInitiator [] - HHH000026: Second-level cache disabled
+2025-07-08 22:31:07.841 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-07-08 22:31:07.966 [main] INFO  com.zaxxer.hikari.HikariDataSource [] - HikariPool-1 - Starting...
+2025-07-08 22:31:09.362 [main] INFO  com.zaxxer.hikari.pool.HikariPool [] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@206b959c
+2025-07-08 22:31:09.366 [main] INFO  com.zaxxer.hikari.HikariDataSource [] - HikariPool-1 - Start completed.
+2025-07-08 22:31:09.737 [main] INFO  o.hibernate.orm.connections.pooling [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.20
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-07-08 22:31:14.063 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-07-08 22:31:16.028 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-08 22:31:18.257 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-07-08 22:31:19.165 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer [] - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsServiceImpl
+2025-07-08 22:31:23.195 [main] INFO  o.a.coyote.http11.Http11NioProtocol [] - Starting ProtocolHandler ["http-nio-8181"]
+2025-07-08 22:31:23.241 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer [] - Tomcat started on port 8181 (http) with context path '/'
+2025-07-08 22:31:23.264 [main] INFO  c.greenacademy.doan.DoAnApplication [] - Started DoAnApplication in 23.609 seconds (process running for 25.273)
+2025-07-08 22:32:49.231 [http-nio-8181-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-07-08 22:32:49.231 [http-nio-8181-exec-1] INFO  o.s.web.servlet.DispatcherServlet [] - Initializing Servlet 'dispatcherServlet'
+2025-07-08 22:32:49.233 [http-nio-8181-exec-1] INFO  o.s.web.servlet.DispatcherServlet [] - Completed initialization in 2 ms
+2025-07-08 22:32:49.760 [http-nio-8181-exec-4] WARN  o.s.d.w.c.SpringDataJacksonConfiguration$PageModule$WarningLoggingModifier [] - Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2025-07-08 22:48:14.693 [http-nio-8181-exec-2] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 22:48:14.780 [http-nio-8181-exec-2] INFO  c.g.d.service.impl.AuthServiceImpl [] - Làm mới token thành công cho user: admin5
+2025-07-08 23:05:53.883 [http-nio-8181-exec-6] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 23:05:53.924 [http-nio-8181-exec-6] INFO  c.g.d.service.impl.AuthServiceImpl [] - Làm mới token thành công cho user: admin5
+2025-07-08 23:14:56.601 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown [] - Commencing graceful shutdown. Waiting for active requests to complete
+2025-07-08 23:14:56.629 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown [] - Graceful shutdown complete
+2025-07-08 23:14:56.683 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-08 23:14:56.688 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource [] - HikariPool-1 - Shutdown initiated...
+2025-07-08 23:14:56.694 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource [] - HikariPool-1 - Shutdown completed.
+2025-07-08 23:15:03.670 [background-preinit] INFO  o.h.validator.internal.util.Version [] - HV000001: Hibernate Validator 8.0.2.Final
+2025-07-08 23:15:03.739 [main] INFO  c.greenacademy.doan.DoAnApplication [] - Starting DoAnApplication using Java 21.0.7 with PID 27148 (C:\Users\nguye\IdeaProjects\do-an\target\classes started by nguye in C:\Users\nguye\IdeaProjects\do-an)
+2025-07-08 23:15:03.740 [main] INFO  c.greenacademy.doan.DoAnApplication [] - No active profile set, falling back to 1 default profile: "default"
+2025-07-08 23:15:05.249 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-07-08 23:15:05.251 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-08 23:15:05.544 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Finished Spring Data repository scanning in 282 ms. Found 18 JPA repository interfaces.
+2025-07-08 23:15:05.574 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-07-08 23:15:05.576 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-07-08 23:15:05.603 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.AuditLogRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:15:05.604 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.BookingRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:15:05.604 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.ComboRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:15:05.604 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.CustomerRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:15:05.604 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.CustomerTierRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:15:05.605 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.DiscountCodeRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:15:05.605 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.EmailLogRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:15:05.605 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.EmailTemplateRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:15:05.605 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.LoyaltyRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:15:05.605 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.LoyaltyTransactionRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:15:05.605 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.NotificationRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:15:05.605 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.OrderComboRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:15:05.607 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.OrderDiscountRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:15:05.607 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.OrderRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:15:05.607 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.ProductRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:15:05.607 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.ProfileRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:15:05.608 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.ServiceRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:15:05.608 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.StaffRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:15:05.608 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Finished Spring Data repository scanning in 15 ms. Found 0 Redis repository interfaces.
+2025-07-08 23:15:06.704 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer [] - Tomcat initialized with port 8181 (http)
+2025-07-08 23:15:06.721 [main] INFO  o.a.coyote.http11.Http11NioProtocol [] - Initializing ProtocolHandler ["http-nio-8181"]
+2025-07-08 23:15:06.724 [main] INFO  o.a.catalina.core.StandardService [] - Starting service [Tomcat]
+2025-07-08 23:15:06.724 [main] INFO  o.a.catalina.core.StandardEngine [] - Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-07-08 23:15:06.809 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [] - Initializing Spring embedded WebApplicationContext
+2025-07-08 23:15:06.810 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext [] - Root WebApplicationContext: initialization completed in 2982 ms
+2025-07-08 23:15:07.018 [main] INFO  o.h.jpa.internal.util.LogHelper [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-08 23:15:07.097 [main] INFO  org.hibernate.Version [] - HHH000412: Hibernate ORM core version 6.6.15.Final
+2025-07-08 23:15:07.147 [main] INFO  o.h.c.i.RegionFactoryInitiator [] - HHH000026: Second-level cache disabled
+2025-07-08 23:15:07.525 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-07-08 23:15:07.567 [main] INFO  com.zaxxer.hikari.HikariDataSource [] - HikariPool-1 - Starting...
+2025-07-08 23:15:08.138 [main] INFO  com.zaxxer.hikari.pool.HikariPool [] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@74026b18
+2025-07-08 23:15:08.140 [main] INFO  com.zaxxer.hikari.HikariDataSource [] - HikariPool-1 - Start completed.
+2025-07-08 23:15:08.268 [main] INFO  o.hibernate.orm.connections.pooling [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.20
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-07-08 23:15:10.141 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-07-08 23:15:10.592 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-08 23:15:11.397 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-07-08 23:15:11.965 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer [] - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsServiceImpl
+2025-07-08 23:15:14.197 [main] INFO  o.a.coyote.http11.Http11NioProtocol [] - Starting ProtocolHandler ["http-nio-8181"]
+2025-07-08 23:15:14.225 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer [] - Tomcat started on port 8181 (http) with context path '/'
+2025-07-08 23:15:14.237 [main] INFO  c.greenacademy.doan.DoAnApplication [] - Started DoAnApplication in 11.489 seconds (process running for 13.138)
+2025-07-08 23:15:26.156 [http-nio-8181-exec-4] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-07-08 23:15:26.157 [http-nio-8181-exec-4] INFO  o.s.web.servlet.DispatcherServlet [] - Initializing Servlet 'dispatcherServlet'
+2025-07-08 23:15:26.161 [http-nio-8181-exec-4] INFO  o.s.web.servlet.DispatcherServlet [] - Completed initialization in 2 ms
+2025-07-08 23:15:27.107 [http-nio-8181-exec-5] WARN  o.s.d.w.c.SpringDataJacksonConfiguration$PageModule$WarningLoggingModifier [] - Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2025-07-08 23:23:27.830 [http-nio-8181-exec-8] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 23:23:27.835 [http-nio-8181-exec-8] ERROR c.g.d.service.impl.AuthServiceImpl [] - Lỗi không xác định khi làm mới token: JWT expired 282831 milliseconds ago at 2025-07-08T16:18:45.000Z. Current time: 2025-07-08T16:23:27.831Z. Allowed clock skew: 0 milliseconds.
+io.jsonwebtoken.ExpiredJwtException: JWT expired 282831 milliseconds ago at 2025-07-08T16:18:45.000Z. Current time: 2025-07-08T16:23:27.831Z. Allowed clock skew: 0 milliseconds.
+	at io.jsonwebtoken.impl.DefaultJwtParser.parse(DefaultJwtParser.java:682)
+	at io.jsonwebtoken.impl.DefaultJwtParser.parse(DefaultJwtParser.java:362)
+	at io.jsonwebtoken.impl.DefaultJwtParser.parse(DefaultJwtParser.java:94)
+	at io.jsonwebtoken.impl.io.AbstractParser.parse(AbstractParser.java:36)
+	at io.jsonwebtoken.impl.io.AbstractParser.parse(AbstractParser.java:29)
+	at io.jsonwebtoken.impl.DefaultJwtParser.parseSignedClaims(DefaultJwtParser.java:821)
+	at com.greenacademy.doan.service.impl.JwtServiceImpl.extractAllClaims(JwtServiceImpl.java:75)
+	at com.greenacademy.doan.service.impl.JwtServiceImpl.extractClaim(JwtServiceImpl.java:36)
+	at com.greenacademy.doan.service.impl.JwtServiceImpl.extractUsername(JwtServiceImpl.java:31)
+	at com.greenacademy.doan.service.impl.AuthServiceImpl.refreshToken(AuthServiceImpl.java:186)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:724)
+	at com.greenacademy.doan.service.impl.AuthServiceImpl$$SpringCGLIB$$0.refreshToken(<generated>)
+	at com.greenacademy.doan.api.AuthController.refreshToken(AuthController.java:57)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:365)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:125)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:119)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at com.greenacademy.doan.config.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:65)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:319)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:243)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:240)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:362)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:278)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1740)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2025-07-08 23:29:08.390 [http-nio-8181-exec-10] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu đăng nhập cho username: admin5
+2025-07-08 23:29:08.808 [http-nio-8181-exec-10] INFO  c.g.d.service.impl.AuthServiceImpl [] - Đăng nhập thành công cho user: admin5 (ID: 6)
+2025-07-08 23:29:50.545 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown [] - Commencing graceful shutdown. Waiting for active requests to complete
+2025-07-08 23:29:50.566 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown [] - Graceful shutdown complete
+2025-07-08 23:29:50.591 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-08 23:29:50.593 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource [] - HikariPool-1 - Shutdown initiated...
+2025-07-08 23:29:50.605 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource [] - HikariPool-1 - Shutdown completed.
+2025-07-08 23:29:56.679 [background-preinit] INFO  o.h.validator.internal.util.Version [] - HV000001: Hibernate Validator 8.0.2.Final
+2025-07-08 23:29:56.726 [main] INFO  c.greenacademy.doan.DoAnApplication [] - Starting DoAnApplication using Java 21.0.7 with PID 52260 (C:\Users\nguye\IdeaProjects\do-an\target\classes started by nguye in C:\Users\nguye\IdeaProjects\do-an)
+2025-07-08 23:29:56.727 [main] INFO  c.greenacademy.doan.DoAnApplication [] - No active profile set, falling back to 1 default profile: "default"
+2025-07-08 23:29:58.437 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-07-08 23:29:58.439 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-08 23:29:58.899 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Finished Spring Data repository scanning in 445 ms. Found 18 JPA repository interfaces.
+2025-07-08 23:29:58.941 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-07-08 23:29:58.943 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-07-08 23:29:58.991 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.AuditLogRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:29:58.992 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.BookingRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:29:58.993 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.ComboRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:29:58.993 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.CustomerRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:29:58.993 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.CustomerTierRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:29:58.995 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.DiscountCodeRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:29:58.996 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.EmailLogRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:29:58.996 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.EmailTemplateRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:29:58.997 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.LoyaltyRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:29:58.997 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.LoyaltyTransactionRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:29:58.998 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.NotificationRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:29:59.000 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.OrderComboRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:29:59.000 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.OrderDiscountRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:29:59.002 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.OrderRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:29:59.003 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.ProductRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:29:59.006 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.ProfileRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:29:59.007 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.ServiceRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:29:59.008 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.StaffRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:29:59.009 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Finished Spring Data repository scanning in 38 ms. Found 0 Redis repository interfaces.
+2025-07-08 23:30:00.358 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer [] - Tomcat initialized with port 8181 (http)
+2025-07-08 23:30:00.379 [main] INFO  o.a.coyote.http11.Http11NioProtocol [] - Initializing ProtocolHandler ["http-nio-8181"]
+2025-07-08 23:30:00.382 [main] INFO  o.a.catalina.core.StandardService [] - Starting service [Tomcat]
+2025-07-08 23:30:00.382 [main] INFO  o.a.catalina.core.StandardEngine [] - Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-07-08 23:30:00.461 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [] - Initializing Spring embedded WebApplicationContext
+2025-07-08 23:30:00.462 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext [] - Root WebApplicationContext: initialization completed in 3681 ms
+2025-07-08 23:30:00.685 [main] INFO  o.h.jpa.internal.util.LogHelper [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-08 23:30:00.758 [main] INFO  org.hibernate.Version [] - HHH000412: Hibernate ORM core version 6.6.15.Final
+2025-07-08 23:30:00.805 [main] INFO  o.h.c.i.RegionFactoryInitiator [] - HHH000026: Second-level cache disabled
+2025-07-08 23:30:01.166 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-07-08 23:30:01.209 [main] INFO  com.zaxxer.hikari.HikariDataSource [] - HikariPool-1 - Starting...
+2025-07-08 23:30:01.688 [main] INFO  com.zaxxer.hikari.pool.HikariPool [] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4902c584
+2025-07-08 23:30:01.690 [main] INFO  com.zaxxer.hikari.HikariDataSource [] - HikariPool-1 - Start completed.
+2025-07-08 23:30:01.789 [main] INFO  o.hibernate.orm.connections.pooling [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.20
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-07-08 23:30:05.111 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-07-08 23:30:05.581 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-08 23:30:06.840 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-07-08 23:30:07.847 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer [] - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsServiceImpl
+2025-07-08 23:30:11.211 [main] INFO  o.a.coyote.http11.Http11NioProtocol [] - Starting ProtocolHandler ["http-nio-8181"]
+2025-07-08 23:30:11.257 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer [] - Tomcat started on port 8181 (http) with context path '/'
+2025-07-08 23:30:11.287 [main] INFO  c.greenacademy.doan.DoAnApplication [] - Started DoAnApplication in 15.346 seconds (process running for 16.586)
+2025-07-08 23:30:28.530 [http-nio-8181-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-07-08 23:30:28.530 [http-nio-8181-exec-1] INFO  o.s.web.servlet.DispatcherServlet [] - Initializing Servlet 'dispatcherServlet'
+2025-07-08 23:30:28.533 [http-nio-8181-exec-1] INFO  o.s.web.servlet.DispatcherServlet [] - Completed initialization in 3 ms
+2025-07-08 23:30:29.142 [http-nio-8181-exec-5] WARN  o.s.d.w.c.SpringDataJacksonConfiguration$PageModule$WarningLoggingModifier [] - Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2025-07-08 23:46:15.267 [http-nio-8181-exec-1] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu làm mới token
+2025-07-08 23:46:15.688 [http-nio-8181-exec-1] INFO  c.g.d.service.impl.AuthServiceImpl [] - Làm mới token thành công cho user: admin5
+2025-07-08 23:51:27.502 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown [] - Commencing graceful shutdown. Waiting for active requests to complete
+2025-07-08 23:51:27.530 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown [] - Graceful shutdown complete
+2025-07-08 23:51:27.589 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean [] - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-08 23:51:27.593 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource [] - HikariPool-1 - Shutdown initiated...
+2025-07-08 23:51:27.606 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource [] - HikariPool-1 - Shutdown completed.
+2025-07-08 23:51:38.975 [background-preinit] INFO  o.h.validator.internal.util.Version [] - HV000001: Hibernate Validator 8.0.2.Final
+2025-07-08 23:51:39.054 [main] INFO  c.greenacademy.doan.DoAnApplication [] - Starting DoAnApplication using Java 21.0.7 with PID 52384 (C:\Users\nguye\IdeaProjects\do-an\target\classes started by nguye in C:\Users\nguye\IdeaProjects\do-an)
+2025-07-08 23:51:39.055 [main] INFO  c.greenacademy.doan.DoAnApplication [] - No active profile set, falling back to 1 default profile: "default"
+2025-07-08 23:51:40.487 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-07-08 23:51:40.489 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-08 23:51:40.814 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Finished Spring Data repository scanning in 312 ms. Found 18 JPA repository interfaces.
+2025-07-08 23:51:40.841 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-07-08 23:51:40.842 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-07-08 23:51:40.871 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.AuditLogRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:51:40.871 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.BookingRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:51:40.872 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.ComboRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:51:40.872 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.CustomerRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:51:40.873 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.CustomerTierRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:51:40.873 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.DiscountCodeRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:51:40.873 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.EmailLogRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:51:40.873 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.EmailTemplateRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:51:40.873 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.LoyaltyRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:51:40.874 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.LoyaltyTransactionRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:51:40.874 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.NotificationRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:51:40.874 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.OrderComboRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:51:40.874 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.OrderDiscountRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:51:40.875 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.OrderRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:51:40.875 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.ProductRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:51:40.875 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.ProfileRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:51:40.875 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.ServiceRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:51:40.875 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport [] - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.greenacademy.doan.repository.StaffRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2025-07-08 23:51:40.876 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate [] - Finished Spring Data repository scanning in 14 ms. Found 0 Redis repository interfaces.
+2025-07-08 23:51:42.031 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer [] - Tomcat initialized with port 8181 (http)
+2025-07-08 23:51:42.049 [main] INFO  o.a.coyote.http11.Http11NioProtocol [] - Initializing ProtocolHandler ["http-nio-8181"]
+2025-07-08 23:51:42.051 [main] INFO  o.a.catalina.core.StandardService [] - Starting service [Tomcat]
+2025-07-08 23:51:42.051 [main] INFO  o.a.catalina.core.StandardEngine [] - Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-07-08 23:51:42.152 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [] - Initializing Spring embedded WebApplicationContext
+2025-07-08 23:51:42.152 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext [] - Root WebApplicationContext: initialization completed in 3026 ms
+2025-07-08 23:51:42.391 [main] INFO  o.h.jpa.internal.util.LogHelper [] - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-08 23:51:42.550 [main] INFO  org.hibernate.Version [] - HHH000412: Hibernate ORM core version 6.6.15.Final
+2025-07-08 23:51:42.633 [main] INFO  o.h.c.i.RegionFactoryInitiator [] - HHH000026: Second-level cache disabled
+2025-07-08 23:51:43.273 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo [] - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-07-08 23:51:43.328 [main] INFO  com.zaxxer.hikari.HikariDataSource [] - HikariPool-1 - Starting...
+2025-07-08 23:51:44.047 [main] INFO  com.zaxxer.hikari.pool.HikariPool [] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@337fb1a5
+2025-07-08 23:51:44.052 [main] INFO  com.zaxxer.hikari.HikariDataSource [] - HikariPool-1 - Start completed.
+2025-07-08 23:51:44.360 [main] INFO  o.hibernate.orm.connections.pooling [] - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.20
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-07-08 23:51:47.886 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-07-08 23:51:48.479 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean [] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-08 23:51:49.887 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory [] - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-07-08 23:51:50.488 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer [] - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsServiceImpl
+2025-07-08 23:51:53.156 [main] INFO  o.a.coyote.http11.Http11NioProtocol [] - Starting ProtocolHandler ["http-nio-8181"]
+2025-07-08 23:51:53.181 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer [] - Tomcat started on port 8181 (http) with context path '/'
+2025-07-08 23:51:53.195 [main] INFO  c.greenacademy.doan.DoAnApplication [] - Started DoAnApplication in 15.259 seconds (process running for 17.186)
+2025-07-08 23:52:11.723 [http-nio-8181-exec-3] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-07-08 23:52:11.723 [http-nio-8181-exec-3] INFO  o.s.web.servlet.DispatcherServlet [] - Initializing Servlet 'dispatcherServlet'
+2025-07-08 23:52:11.724 [http-nio-8181-exec-3] INFO  o.s.web.servlet.DispatcherServlet [] - Completed initialization in 0 ms
+2025-07-08 23:53:20.761 [http-nio-8181-exec-8] WARN  o.s.d.w.c.SpringDataJacksonConfiguration$PageModule$WarningLoggingModifier [] - Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2025-07-08 23:53:58.041 [http-nio-8181-exec-5] INFO  c.g.d.service.impl.AuthServiceImpl [] - Bắt đầu đăng nhập cho username: admin1
+2025-07-08 23:53:58.431 [http-nio-8181-exec-5] INFO  c.g.d.service.impl.AuthServiceImpl [] - Đăng nhập thành công cho user: admin1 (ID: 4)
